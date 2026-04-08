@@ -1,0 +1,394 @@
+﻿* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Microsoft YaHei", "Segoe UI", sans-serif;
+  color: #111;
+  line-height: 1.75;
+  background: #f8f8f8;
+  overflow-x: hidden;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  border-radius: 0;
+}
+
+iframe {
+  display: block;
+  border-radius: 0;
+}
+
+.外框 {
+  width: 94%;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.网站头部 {
+  background: #f2f2f2;
+  border-bottom: 1px solid #ccc;
+}
+
+.导航外框 {
+  min-height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.标题 {
+  color: #111;
+  font-size: 1.75rem;
+  font-weight: 700;
+}
+
+.网站导航 {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.网站导航 a {
+  color: black;
+  text-decoration: none;
+  padding: 7px 12px;
+  font-size: 1rem;
+}
+
+.网站导航 a.当前 {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.3rem;
+}
+
+.首页横幅,
+.内页横幅 {
+  position: relative;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+
+.首页横幅 {
+  min-height: 74vh;
+  background: url("https://de7i3bh7bgh0d.cloudfront.net/2022/08/05/21/54/18/99333147-f97f-492f-9037-8185c18cc9ef/BLE_ThousandYearBloodWar_blog_1200x630_FINAL.jpg") center 18% / cover no-repeat;
+}
+
+.内页横幅 {
+  min-height: 46vh;
+  background: url("https://bleach-anime.com/assets/img/top/main_10.jpg") center / cover no-repeat;
+}
+
+.剧情横幅 {
+  min-height: 74vh;
+}
+
+.人物横幅 {
+  min-height: 72vh;
+}
+
+.画廊横幅 {
+  min-height: 62vh;
+}
+
+.漫画横幅 {
+  min-height: 46vh;
+}
+
+.人物页横幅 {
+  background-image: url("../assets/covers/characters-banner.png");
+}
+
+.剧情页横幅 {
+  background-image: url("https://bleach-anime.com/stories/assets/img/kv_pc.png");
+}
+
+.画廊页横幅 {
+  background-image: url("../assets/covers/gallery-banner.png");
+}
+
+.漫画页横幅 {
+  background-image: url("https://img95.699pic.com/photo/30651/5386.jpg_wh860.jpg");
+}
+
+.横幅内容 {
+  position: relative;
+  width: 92%;
+  max-width: 760px;
+  color: seashell;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+h1 {
+  margin-top: 0.45rem;
+  font-size: 4rem;
+}
+
+h2 {
+  font-size: 2.4rem;
+}
+
+h3 {
+  font-size: 1.7rem;
+}
+
+p {
+  margin: 0;
+}
+
+.分区 {
+  padding: 3.2rem 0;
+}
+
+.分区标题 {
+  margin-bottom: 1.2rem;
+}
+
+.分区标题 p {
+  margin-top: 0.5rem;
+  color: dimgrey;
+}
+
+.介绍面板 {
+  display: block;
+}
+.画廊项,
+.漫画卡片 {
+  border-radius: 0;
+  overflow: hidden;
+  background: white;
+}
+
+.剧情项 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  align-items: start;
+}
+
+.剧情文字 {
+  max-width: 56ch;
+}
+
+.剧情向左 .剧情文字 {
+  grid-column: 1;
+}
+
+.剧情向右 .剧情文字 {
+  grid-column: 2;
+}
+
+.剧情视频 {
+  width: 100%;
+  max-width: 680px;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  border: 1px solid rgba(18, 18, 18, 0.14);
+}
+
+.剧情向左 .剧情视频 {
+  grid-column: 2;
+}
+
+.剧情向右 .剧情视频 {
+  grid-column: 1;
+}
+
+.剧情文字 h2 {
+  font-size: 3rem;
+}
+
+.剧情文字 p {
+  margin-top: 1rem;
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: black;
+}
+
+.人物列表 {
+  display: grid;
+  gap: 48px;
+}
+
+.人物项 {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 28px;
+  align-items: start;
+}
+
+.人物文字 h2 {
+  font-size: 3.4rem;
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
+  line-height: 1.05;
+}
+
+.人物文字 p {
+  margin-top: 1.2rem;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: black;
+}
+
+.人物图像 {
+  width: 100%;
+  max-width: 300px;
+  height: 640px;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+
+.画廊网格 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.画廊项 {
+  margin: 0;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(18, 18, 18, 0.14);
+  min-height: 560px;
+}
+
+.画廊项 img,
+.人物图像 img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.人物图像 img {
+  object-position: center top;
+}
+
+.视频框,
+.剧情视频 {
+  width: 100%;
+  border-radius: 0;
+  overflow: hidden;
+  background: black;
+}
+
+.视频框 {
+  max-width: 920px;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  border: 1px solid rgba(18, 18, 18, 0.2);
+}
+
+.视频框 iframe,
+.剧情视频 iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.漫画区 {
+  min-width: 0;
+}
+
+.漫画条 {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.漫画网格 {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  padding: 40px 10px 20px;
+  scroll-behavior: smooth;
+}
+
+.漫画网格::-webkit-scrollbar {
+  display: none;
+}
+
+.漫画卡片 {
+  border-radius: 0;
+  overflow: hidden;
+  border: 1px solid rgba(0, 0, 0, 0.18);
+  background: white;
+  padding: 8px;
+  min-width: 360px;
+  flex: none;
+  cursor: pointer;
+  transform: scale(0.94);
+  transition: transform 0.2s ease;
+}
+
+.漫画卡片 img {
+  width: 100%;
+  height: 560px;
+  object-fit: cover;
+}
+
+.漫画卡片.active {
+  transform: scale(1.12);
+}
+
+.条按钮 {
+  width: 50px;
+  height: 50px;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  background: white;
+  color: black;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.条按钮:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.排行区 {
+  margin-top: 24px;
+  padding: 0;
+}
+
+.排行区 h2 {
+  font-size: 1.8rem;
+  margin-bottom: 18px;
+}
+
+.排行网格 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+  max-width: 700px;
+}
+
+.排行项 {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  border: 1px solid rgba(18, 18, 18, 0.16);
+  border-radius: 999px;
+  background: floralwhite;
+  padding: 10px 24px;
+}
